@@ -15,3 +15,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Project progress
+
+Update [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md) in the same change that delivers a major feature or project milestone. Record what users can do, how it was verified, and any significant work still pending. Distinguish working features from page shells and previews. Keep routine fixes in Git history and use the approved design documents for requirements and contracts.
